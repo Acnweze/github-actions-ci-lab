@@ -1,0 +1,12 @@
+{
+  "name": "github-actions-ci-lab",
+  "version": "1.0.0",
+  "description": "Automated CI pipeline using GitHub Actions",
+  "main": "app/app.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.0.0"
+  }
+}
