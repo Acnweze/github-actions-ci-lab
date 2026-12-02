@@ -2,7 +2,7 @@ const greet = require("../app/app");
 
 test("returns a greeting for a valid name", () => {
   expect(greet("Agatha")).toBe(
-    "Hello, Agatha! Welcome to our DevOps."
+    "Hello, Agatha! Welcome to our CI lab."
   );
 });
 
